@@ -1,0 +1,2 @@
+const car=[{name:"BMW", color:"red",url:"https://images.pexels.com/photos/1724182/pexels-photo-1724182.jpeg"}, {name:"Audi", color:"yellow",url:"https://images.pexels.com/photos/33032773/pexels-photo-33032773.jpeg"}, {name:"Mercedes",color:"dark blue",url:"https://images.pexels.com/photos/3221145/pexels-photo-3221145.jpeg"}];
+export default car;

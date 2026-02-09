@@ -1,0 +1,39 @@
+.a{
+  color: rgb(0, 0, 0);
+}
+.layout{
+  color: blue;
+}
+body{
+  background-color: #d7f8fa;
+   display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  height: 500;           /* full screen */
+  
+}
+.container{
+  width: 700px;
+  container: center;
+  padding: 60px;
+  background-color: rgba(94, 104, 217, 0.386);
+  border-radius: 10px;
+ display: flex;
+ flex-direction: row;   
+ flex-wrap: wrap;  
+ gap:100px;
+text-align: center;
+} 
+.student {
+  margin-top: 20px;
+  padding: 15px;
+  width: 250px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.buttonstyle{
+  display:flex;
+gap:50px;
+flex-direction: row;
+}

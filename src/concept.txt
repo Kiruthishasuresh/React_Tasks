@@ -1,0 +1,95 @@
+1)they are two types of components in react
+class component (oops related) it is not used by all user's
+functional component (mostly prefer this for create the component)
+
+2)inside the tag tag name should be start with small letter
+eg:
+<h1> ----> valid it is considered as tag
+<H1> ----> invalid as a tag but it considered as a component
+in html , it only pass the value so we give the var in {} for print it.
+
+3)jsx --->javaScript XML
+XML is a markup language for mapping and data transfer
+I. app.jsx is a root component
+
+4) rfce ---> default structure for the react project
+(react functional component expononent)
+
+5)app.jsx is a root component that helps to connect all the components by importing 
+those components into the it.
+
+6)Function Parameter{name,dept,year}//it is props drilling
+Prop drilling happens when you pass data (props) from a parent component down to deeply nested child 
+components through multiple intermediate components, even when those intermediate components don’t need the data. 
+      eg: office need the student data the office boy 
+      request the hod for the student detail then the 
+      instruction passed to the tutor finally tutor
+       call the student
+
+another method for props drilling instead of this {name,age,dept} we can use {props}
+so we can use it by props.field in accessing the variable.
+7) commment line: "{/* child class */}"
+
+8)
+array obj may store in js and accessed through the jsx filw by import it and use map for access the object in array like[{},{},{}]
+
+9)onChange={(e)=>setUser(e.target.value)}///event listener that change something when we click or enter the value in text box
+it change the value of the usestate variable
+
+10)spread operator: used for merge two array objects
+use cases:copy,iterate,merge
+
+const a=[20,10,22]
+const b=[33,21,23]
+const merge=[...a,...b]
+console.log(merge) // [20,10,22,33,21,23]
+const add=[...merge,100,200]
+console.log(add) //[20,10,22,33,21,23,100,200]
+
+ useEffect(()=>{
+        fetch("https://jsonplaceholder.typicode.com/users").then((res)=>res.json()).then((data)=>setUser(data))
+    },[])
+
+
+    fetch("https://jsonplaceholder.typicode.com/users")==>fetch the data from the url
+    .then((res)=>res.json())==>convert the data into json
+
+    When you use fetch(), it returns a Response object, not the actual data.
+    This returns something like:
+
+Response { status: 200, body: ReadableStream }
+
+
+To convert this response into usable JSON data, we do:
+
+.then((res) => res.json())
+
+3️⃣ Step-by-step flow
+
+Component loads
+
+useEffect() runs
+
+fetch() sends request to server
+
+Server sends back a response
+
+.then(res => res.json())
+→ converts the response into JavaScript data
+
+.then(data => setUsers(data))
+→ stores the data in React state
+
+React re-renders with the new data
+In this code:
+
+useEffect(() => {
+  fetch(url)
+    .then(res => res.json())
+    .then(data => setData(data));
+}, []);   // 👈 this empty array is the condition
+
+
+The [] (called the dependency array) is the condition.
+useState():
+useState stores data and tells React to update the UI when that data changes.
