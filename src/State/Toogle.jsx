@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 
 function Toogle() {
     const [click,setClick]=useState(true);
+    setClick();
   return (
     <div>
          <h1>please click</h1>

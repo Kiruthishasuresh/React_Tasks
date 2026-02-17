@@ -1,32 +1,29 @@
 import { useState } from 'react'
 import './App.css'   
-import Page from './Component/Function'
-import Object from './Component/Object'
-import Parameter from './Component/Parameter'
-import Greeting from './Component/Greeting'
-import Array_object from './Component/Array_object'
-import User from './State/User'
-import Increment from './State/Increment'
-import Employee from './State/Employee'
-import Toogle from './State/Toogle' 
-import Colour from './State/Colour'
-import FetchData from './State/FetchData'
-import Employeeform from './State/Employeeform'
+import Musics from "./Route_library/Musics";
+import Movie from "./Route_library/Movie";
+import Magazines from "./Route_library/Magazine";
+import { NavLink } from 'react-router-dom'
+import { BrowserRouter as Router ,Route,Routes} from 'react-router-dom'
 function App() {
    return (
-    <div className='layout' >
-    {/*<h1>Hello, This is My React Project</h1> 
-    <h1>guysss</h1><Greeting/>
-    <Page/>
-    <Object/>
-    <Parameter name="kiruthi" dept="CST" year="3rd"/>
-    <Array_object/>
-    <User/>
-    <Increment/>
-    <Employee/><Toogle/> <FetchData/>
-    <Colour/>*/}
-   
-    <Employeeform/>
+    <div >
+   <Router>
+    <header>🎵Media❤️</header>
+    <nav>
+        <NavLink to='/'></NavLink>
+        <NavLink to='/musics'>Musics</NavLink>
+        <NavLink to='/magazines'>Magazines</NavLink>
+        <NavLink to='/movies'>Movies</NavLink>
+    </nav>
+    <Routes>
+      <Route path='/' element={<Musics />}/>
+      <Route path='/musics' element={<Musics />}/>
+      <Route path='/magazines' element={<Magazines />}/>
+      <Route path='/movies' element={<Movie />}/>
+    </Routes>
+   </Router>
+    
   </div>
   )
 }

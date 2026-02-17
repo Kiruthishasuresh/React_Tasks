@@ -46,7 +46,7 @@ console.log(merge) // [20,10,22,33,21,23]
 const add=[...merge,100,200]
 console.log(add) //[20,10,22,33,21,23,100,200]
 
- useEffect(()=>{
+ 11)useEffect(()=>{
         fetch("https://jsonplaceholder.typicode.com/users").then((res)=>res.json()).then((data)=>setUser(data))
     },[])
 
@@ -91,5 +91,49 @@ useEffect(() => {
 
 
 The [] (called the dependency array) is the condition.
-useState():
+
+12)useState():
 useState stores data and tells React to update the UI when that data changes.
+Never call setState / setCount directly inside the component body.
+
+eg:
+function Counter() {
+  const [count, setCount] = useState(0);
+
+  if (count === 0) {
+    setCount(1);   // ❌ BAD
+  }
+
+  return <h1>{count}</h1>;
+}
+13) routing:
+npm install react-router-dom ==>router library for navigate the components
+router is a container
+routes for mapping with multi component
+route for url map
+
+ {/*<h1>Hello, This is My React Project</h1> 
+    <h1>guysss</h1><Greeting/>
+    <Page/>
+    <Object/>
+    <Parameter name="kiruthi" dept="CST" year="3rd"/>
+    <Array_object/>
+    <User/>
+    <Increment/>
+    <Employee/><Toogle/> <FetchData/>
+    <Colour/>
+    <Employeeform/>*/}
+    import Page from './Component/Function'
+import Object from './Component/Object'
+import Parameter from './Component/Parameter'
+import Greeting from './Component/Greeting'
+import Array_object from './Component/Array_object'
+import User from './State/User'
+import Increment from './State/Increment'
+import Employee from './State/Employee'
+import Toogle from './State/Toogle' 
+import Colour from './State/Colour'
+import FetchData from './State/FetchData'
+import Employeeform from './State/Employeeform'
+import BookStore from './State/BookStore'
+

@@ -1,39 +1,103 @@
-.a{
-  color: rgb(0, 0, 0);
+/* RESET */
+* {
+  box-sizing: border-box;
 }
-.layout{
-  color: blue;
+
+/* BODY */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #ffeef3, #e8fbff);
+  font-family: "Segoe UI", Arial, sans-serif;
 }
-body{
-  background-color: #d7f8fa;
-   display: flex;
-  justify-content: center; /* horizontal */
-  align-items: center;     /* vertical */
-  height: 500;           /* full screen */
-  
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #ff4d6d, #ff758f);
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 20px;
+  text-align: center;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
-.container{
-  width: 700px;
-  container: center;
-  padding: 60px;
-  background-color: rgba(94, 104, 217, 0.386);
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background: white;
+  padding: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 8px 22px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background: #ff4d6d;
+  color: white;
+}
+
+nav a.active {
+  background: #ff4d6d;
+  color: white;
+}
+
+/* CONTENT AREA */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+/* CARD */
+.card {
+  width: 200px;
+  background: white;
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* HOVER */
+.card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
   border-radius: 10px;
- display: flex;
- flex-direction: row;   
- flex-wrap: wrap;  
- gap:100px;
-text-align: center;
-} 
-.student {
-  margin-top: 20px;
-  padding: 15px;
-  width: 250px;
-  background-color: #ffffff;
-  border-radius: 10px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
-.buttonstyle{
-  display:flex;
-gap:50px;
-flex-direction: row;
+
+/* TITLE */
+.card h3 {
+  margin: 12px 0 6px;
+  color: #222;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* DATE */
+.card p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
 }
